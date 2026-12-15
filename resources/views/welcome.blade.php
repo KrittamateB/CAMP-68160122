@@ -125,9 +125,9 @@
       <h2>🏫 ข้อมูลส่วนตัว</h2>
       <p>
         <strong>ชื่อเล่น:</strong> โลมา<br>
-        <strong>อายุ:</strong> 11 ปี<br>
-        <strong>ระดับชั้น:</strong> ประถมศึกษาปีที่ 5<br>
-        <strong>โรงเรียน:</strong> โรงเรียนของเรา
+        <strong>อายุ:</strong> 20 ปี<br>
+        <strong>ระดับชั้น:</strong> ปี 2<br>
+        <strong>มหาวิทยาลัย:</strong> มหาวิทยาลัยบูรพา<br>
       </p>
     </div>
 
