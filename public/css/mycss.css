@@ -1,7 +1,165 @@
 /*
 file: mycss.css
 */
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Prompt', sans-serif;
+  background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
+  color: #334155;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
 h1 {
-    color: blue;
-    font-size: 30px;
+  color: #1e3a8a;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+form {
+  background-color: #ffffff;
+  padding: 32px 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.1);
+  width: 100%;
+  max-width: 560px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td {
+  padding: 8px 6px;
+  vertical-align: middle;
+  font-size: 15px;
+}
+
+/* คอลัมน์ชื่อหัวข้อด้านซ้าย */
+tr td:first-child {
+  font-weight: 500;
+  color: #475569;
+  width: 35%;
+}
+
+/* ช่องกรอกข้อมูลทั่วไป */
+input[type="text"],
+input[type="date"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  font-family: 'Prompt', sans-serif;
+  font-size: 14px;
+  color: #1e293b;
+  background-color: #f8fafc;
+  transition: all 0.2s ease;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+/* ปุ่มอัปโหลดไฟล์ */
+input[type="file"] {
+  font-family: 'Prompt', sans-serif;
+  font-size: 13px;
+  color: #64748b;
+  width: 100%;
+}
+
+input[type="file"]::file-selector-button {
+  font-family: 'Prompt', sans-serif;
+  background-color: #eff6ff;
+  color: #2563eb;
+  border: 1px solid #bfdbfe;
+  padding: 6px 12px;
+  border-radius: 6px;
+  margin-right: 10px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+input[type="file"]::file-selector-button:hover {
+  background-color: #dbeafe;
+}
+
+/* Radio และ Checkbox */
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: #2563eb;
+  transform: scale(1.1);
+  margin-right: 4px;
+  cursor: pointer;
+}
+
+label {
+  margin-right: 14px;
+  cursor: pointer;
+  font-weight: 400;
+  color: #334155;
+}
+
+/* ปุ่ม Reset และ Submit */
+input[type="reset"],
+input[type="submit"] {
+  font-family: 'Prompt', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 10px 28px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+input[type="submit"] {
+  background-color: #2563eb;
+  color: #ffffff;
+  width: 100%;
+}
+
+input[type="submit"]:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+}
+
+input[type="reset"] {
+  background-color: #f1f5f9;
+  color: #475569;
+  border: 1px solid #cbd5e1;
+  width: 100%;
+}
+
+input[type="reset"]:hover {
+  background-color: #e2e8f0;
+  color: #1e293b;
 }
